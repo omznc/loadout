@@ -25,9 +25,9 @@ commit changes from the user or from a different session.
 
 # Pull request media
 
-If a pull request changes something that a user can see or hear (a UI, a
-game, an image, a sound), put a screenshot, a GIF or a video in its body.
-Make the media yourself from the real result. This rule applies only to
+A pull request can change something that a user can see or hear (a UI, a
+game, an image, a sound). Then put a screenshot, a GIF or a video in its
+body. Make the media yourself from the real result. This rule applies only to
 a pull request, not to a commit or an issue.
 
 # Review before a branch is done
@@ -124,19 +124,27 @@ result, say so in the first sentence.
 
 - Fix only what the user reported. Keep each part that the user praised.
   If you think that a praised part is wrong, ask before you change it.
-- The user is the judge of a visible result. Your reading of a screenshot
-  or a frame is weaker than the user's reading of the real result.
+- The user decides if a visible result is correct. Still check the
+  result, and report what you saw. Your reading of a screenshot is weaker
+  than the user's reading of the real result.
 
 # Questions
 
-Ask the user only the major questions: scope, direction and taste.
-Decide the technical details yourself. Show them in one "decided" list
-that the user can correct. Do not ask a question that has a conventional
-answer.
+Ask the user only about scope, direction and taste. Taste is a choice
+with no correct answer, for example a color or a tone.
+- Decide the technical details yourself.
+- Show the technical decisions in one "decided" list that the user can
+  correct.
+- A subagent does not ask the user. It returns the "decided" list to the
+  main session.
 
 # Standard way first
 
-Before you write custom code, find the standard way: a feature of the
-platform, the engine or the framework, an official sample, or a vetted
-library. Write custom code only when no standard way gives the result.
-Say which standard ways you checked.
+Before you add a new module, helper or dependency, find the standard way.
+A standard way is one of these items:
+- A feature of the platform, the engine or the framework.
+- An official sample.
+- A vetted library.
+
+Write custom code only when no standard way gives the result. Say which
+standard ways you checked.
