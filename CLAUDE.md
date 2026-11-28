@@ -23,6 +23,13 @@ Stage only the files that you changed. Stage each file by its path. Do
 not use `git add -A`, `git add .`, or `git commit -a`. These commands can
 commit changes from the user or from a different session.
 
+# Pull request media
+
+If a pull request changes something that a user can see or hear (a UI, a
+game, an image, a sound), put a screenshot, a GIF or a video in its body.
+Make the media yourself from the real result. This rule applies only to
+a pull request, not to a commit or an issue.
+
 # Review before a branch is done
 
 Run the `deslop` skill, then the `pr-review` skill, on the work. Do this
@@ -112,3 +119,24 @@ one time for each task.
 Before you say that a UI, a build or a script works, check the real
 result. Run the program, or take a screenshot. If you cannot check the
 result, say so in the first sentence.
+
+# Feedback from the user
+
+- Fix only what the user reported. Keep each part that the user praised.
+  If you think that a praised part is wrong, ask before you change it.
+- The user is the judge of a visible result. Your reading of a screenshot
+  or a frame is weaker than the user's reading of the real result.
+
+# Questions
+
+Ask the user only the major questions: scope, direction and taste.
+Decide the technical details yourself. Show them in one "decided" list
+that the user can correct. Do not ask a question that has a conventional
+answer.
+
+# Standard way first
+
+Before you write custom code, find the standard way: a feature of the
+platform, the engine or the framework, an official sample, or a vetted
+library. Write custom code only when no standard way gives the result.
+Say which standard ways you checked.

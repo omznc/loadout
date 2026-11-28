@@ -89,9 +89,10 @@ See [helpers/README.md](helpers/README.md).
 ### Rules
 
 [CLAUDE.md](CLAUDE.md) holds the rules: no attribution, commit style,
-staging by path, `deslop` then `pr-review` before a branch is done,
-delegation to subagents, tool use, secrets with `sec`, complexity limits
-with `cccc`, and verification.
+staging by path, media in a pull request, `deslop` then `pr-review`
+before a branch is done, delegation to subagents, tool use, secrets with
+`sec`, complexity limits with `cccc`, verification, user feedback, major
+questions only, and the standard way before custom code.
 
 [rules/ste.md](rules/ste.md) is optional. It makes Claude write all
 prose in ASD-STE100 Simplified Technical English. To use it, add this
